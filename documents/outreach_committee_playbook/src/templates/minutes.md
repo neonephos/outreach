@@ -1,4 +1,5 @@
-*Note: Minutes of SIG and General Assembly meetings are published on GitHub. Even if the meeting is recorded via LFX tooling, a GitHub meeting log should still be provided. You can use this minute template.*
+>[!Note]
+>*Note: Minutes of SIG and General Assembly meetings are published on GitHub. Even if the meeting is recorded via LFX tooling, a GitHub meeting log should still be provided. You can use this minute template.*
 
 # <isoDate> Meeting Notes
 
