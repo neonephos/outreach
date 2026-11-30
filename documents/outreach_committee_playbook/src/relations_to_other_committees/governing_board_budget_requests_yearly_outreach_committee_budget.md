@@ -37,7 +37,7 @@ The following categories are commonly considered in the yearly budget.
 |Merchandise|All SIGs|General Merchandise|
 |General|Outreach Committee|Miscellanous, e.g. budget for press releases|
 
-Note: In the Yearly Outreach Committee Budget the requests in the table above are bundled into a single request.
+Note: The requests in the table above are [bundled into a single request](./../templates/governing_board_budget_proposal_issue.md).
 
 > [!Tip]
 > The Outreach Committee chairperson should work together with the SIGs to align on the items.
