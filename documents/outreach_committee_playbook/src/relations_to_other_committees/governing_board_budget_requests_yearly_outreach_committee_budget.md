@@ -6,7 +6,7 @@ The yearly Outreach Committee budget is the most important budget to request fro
 
 The NeoNephos LF PMO John Mertic has stated that unused budget between categories in the Yearly Outreach Committee Budget carries over.
 
-> Concrete example: If an event requested €1000 but ultimately only cost €300, the remaining €700 can be used for other items in the Outreach Committee Yearly Budget.>
+> Concrete example: If an event requested €1000 but ultimately only cost €300, the remaining €700 can be used for other items in the Outreach Committee Yearly Budget.
 
 ### Who oversees spent
 
@@ -15,6 +15,9 @@ The NeoNephos LF PMO John Mertic has stated that the NeoNephos LF PMO keeps trac
 ### How to submit 
 
 The Yearly Outreach Committee Budget is submitted via an issue in the [Governing Board repository (private link)](https://github.com/neonephos/gb) by the Outreach Committee Chairperson or delegate thereof.
+
+> [!Tip]
+> Use [this](./../templates/governing_board_budget_proposal_issue.md) template to make the proposal.
 
 ### Due date
 
