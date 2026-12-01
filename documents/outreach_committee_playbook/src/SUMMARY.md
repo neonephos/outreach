@@ -5,6 +5,7 @@
   - [POV: You are a new Outreach Rep.](introduction/onboarding_outreach_representative.md)
 - [Relations to other Committees](relations_to_other_committees/relations_to_other_committees.md)
   - [Outreach Committee and Governing Board](relations_to_other_committees/governing_board.md)
+    - [Roadmap](relations_to_other_committees/governing_board_outreach_committee_roadmap.md)
     - [Budget Requests](relations_to_other_committees/governing_board_budget_requests.md)
       - [Yearly Outreach Committee Budget](relations_to_other_committees/governing_board_budget_requests_yearly_outreach_committee_budget.md)
   - [Outreach Committee and the Technical Advisory Council](relations_to_other_committees/technical_advisory_council.md)
