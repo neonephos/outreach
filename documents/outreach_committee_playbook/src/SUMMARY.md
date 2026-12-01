@@ -19,3 +19,6 @@
   - [Design](design/design.md)
   - [Merchandise](merchandise/merchandise.md)
 - [Link Index](link_index/link_index.md)
+- [Templates](templates/templates.md)
+  - [Minutes](templates/minutes.md)
+  - [Budget Proposal Issue](templates/governing_board_budget_proposal_issue.md)
