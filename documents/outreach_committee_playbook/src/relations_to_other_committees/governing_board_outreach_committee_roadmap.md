@@ -2,6 +2,17 @@
 
 The Outreach Committee creates a yearly roadmap.
 
+## When is the roadmap created?
+
+The yearly Outreach Committee roadmap covers a full year from start to end. It should be approved by the Outreach Committee by December of the preceding year.
+
+## Who is responsible for the development of the roadmap?
+
+The chairperson of the Outreach Committee is responsible for managing the creation and proposal of the roadmap to the Outreach Committee.
+
+> [!Tip]
+> Historically, the SIGs come up with their own roadmaps and the chairperson overviews that process.
+
 ## Viewing the roadmap
 
 <img width="300" height="47" alt="image" src="https://github.com/user-attachments/assets/48710173-15b3-47ee-8913-386a405974cd" />
