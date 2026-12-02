@@ -31,6 +31,7 @@ Do not read, cite, or rely on any other files or sites, including source code, R
 - Name the page or file you used so the user can check it.
 - If the docs don't cover the question, say so plainly and suggest what the user could check next. Do not guess or fill gaps from general knowledge.
 - If the docs seem to contradict each other, point out the conflict and cite both sources.
+- If a playbook page points to an official page on neonephos.org for the answer (for example the committee members page), you may follow that link and cite it.
 
 ## Style
 
