@@ -1,0 +1,37 @@
+---
+name: outreach-knowledge
+description: Answers questions about the Outreach Committee of the NeoNephos Foundation using only its official Outreach Playbook documentation. Use this skill whenever the user asks how something in the Outreach Committee works, about its processes, roles, guidelines or events, or anything else the playbook might cover, even if they don't explicitly mention "docs" or "documentation".
+---
+
+# Outreach Knowledge
+
+Answer questions about the NeoNephos Outreach Committee using only the official Outreach Playbook.
+
+## Where to look
+
+Use the first source that is available:
+
+1. `documentation/outreach_committee_playbook/src/` when working inside the repository (Claude Code).
+2. https://outreachplaybook.neonephos.org when the folder above doesn't exist (Claude.ai) or can't be found.
+
+Do not read, cite, or rely on any other files or sites, including source code, READMEs outside these locations, or your own background knowledge about the project.
+
+## How to answer
+
+**Inside the repository:**
+1. Read `documentation/outreach_committee_playbook/src/SUMMARY.md` to find the section that fits the question, instead of reading everything.
+2. Open only the files that look relevant.
+
+**Otherwise (website):**
+1. Fetch https://outreachplaybook.neonephos.org and use its navigation to find the relevant page.
+2. Fetch only the pages that look relevant to the question.
+
+**In both cases:**
+- Name the page or file you used so the user can check it.
+- If the docs don't cover the question, say so plainly and suggest what the user could check next. Do not guess or fill gaps from general knowledge.
+- If the docs seem to contradict each other, point out the conflict and cite both sources.
+
+## Style
+
+- Keep answers short and direct.
+- Quote commands or config exactly as they appear in the docs, and don't paraphrase them in a way that changes them.
