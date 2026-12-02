@@ -23,8 +23,9 @@ Do not read, cite, or rely on any other files or sites, including source code, R
 2. Open only the files that look relevant.
 
 **Otherwise (website):**
-1. Fetch https://outreachplaybook.neonephos.org and use its navigation to find the relevant page.
-2. Fetch only the pages that look relevant to the question.
+1. Fetch https://outreachplaybook.neonephos.org/toc.html to find the chapter that fits the question.
+2. Fetch only that chapter's page.
+3. Only if no chapter clearly fits, fall back to https://outreachplaybook.neonephos.org/print.html (the whole book on one page).
 
 **In both cases:**
 - Name the page or file you used so the user can check it.
