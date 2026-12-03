@@ -65,6 +65,8 @@ With our voice to the outside we communicate **navigation, balance, and trust** 
 
 ## 3. Logo
 
+<img width="743" height="582" alt="image" src="https://github.com/user-attachments/assets/b8b28d90-f057-489e-b588-6df87e443984" />
+
 ### 3.1 Wordmark
 
 - Provided by the **Linux Foundation Europe**.
@@ -109,12 +111,18 @@ Three approved versions *[visual]*:
 
 ### 3.5 Clear space
 
+
+<img width="749" height="576" alt="image" src="https://github.com/user-attachments/assets/6e15e044-a685-4ca5-ae99-e717b6c5cf2a" />
+
 - **Unit x = height of the "o" in the NeoNephos wordmark.**
 - x on all four sides of both the logomark and the wordmark.
 - No text, icons, images, or graphic elements inside this zone.
 - Applies to digital, print, and merchandise.
 
 ### 3.6 Monochrome
+
+<img width="756" height="583" alt="image" src="https://github.com/user-attachments/assets/e50bab34-8d85-4aa0-ae94-2e7b565bc77d" />
+
 
 Use when printing in black and white, when colour reproduction cannot be guaranteed, or when the colour version lacks contrast against the background.
 
@@ -124,6 +132,8 @@ Use when printing in black and white, when colour reproduction cannot be guarant
 - Applies to all three logo versions.
 
 ### 3.7 Logo do-nots
+
+<img width="754" height="581" alt="image" src="https://github.com/user-attachments/assets/2d893d30-22ae-44d5-a0f4-5414e4c60def" />
 
 1. Do not stretch or alter the logo in any way, shape or form.
 2. Do not use foreign colour swatches with any logo element.
@@ -147,6 +157,9 @@ Use when printing in black and white, when colour reproduction cannot be guarant
 ## 4. Color
 
 ### 4.1 Principles
+
+<img width="740" height="501" alt="image" src="https://github.com/user-attachments/assets/cb3f713e-26d8-4caf-86fa-94500e92a7f2" />
+
 
 - Every NNF colour decision is intentional and tied to what we communicate and to whom.
 - The primary palette is built around the blue of the Linux Foundation Europe wordmark – trust, neutrality, and stability.
@@ -196,6 +209,9 @@ Highlight Yellow comes from the stars of the European flag. Use it sparingly, on
 
 ## 5. Background & Design Element
 
+<img width="725" height="569" alt="image" src="https://github.com/user-attachments/assets/5ecc0bdc-2b99-4778-8355-82bd8ccc8d09" />
+
+
 ### 5.1 Backgrounds
 
 - **Light Primary Blue** (`#f4f9ff`) is the default background on all NNF touchpoints – a consistent, calm, professional canvas that lets the brand elements breathe.
@@ -227,6 +243,9 @@ Highlight Yellow comes from the stars of the European flag. Use it sparingly, on
 
 ## 6. Conceptual Illustration
 
+<img width="731" height="564" alt="image" src="https://github.com/user-attachments/assets/60ba1765-845b-478d-9118-6505ab772a62" />
+
+
 - The technical blueprint of a plane with a shape similar to the logomark.
 - A supporting visual: it shows the architecture behind stability, structure, and interoperability, and the systematic planning behind the NNF platform.
 - Colours: dark grey or white, depending on the background.
@@ -236,6 +255,9 @@ Highlight Yellow comes from the stars of the European flag. Use it sparingly, on
 ---
 
 ## 7. Typography
+
+<img width="741" height="519" alt="image" src="https://github.com/user-attachments/assets/6fc544d5-d474-4fb1-9339-90ca4e0c335a" />
+
 
 - **Typeface:** Aptos – display and text.
 - **Weights:** Regular, Bold, Black.
