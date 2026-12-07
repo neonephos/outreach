@@ -23,9 +23,13 @@
 2. *The footer is positioned consistently at the bottom.*
 3. *The original proportions and visual appearance*
 
-# November Recap
+# End-of-year Recap
 
-Welcome back! The year slowly is coming to an end. The stream of NNF news does not halt, however. Let's show you what we've been up to:
+Welcome back! What better way to cap off the end of the year than revisiting what has happened thus far and a brief outlook on what's to come.
+
+## 
+
+The stream of NNF news does not halt, however. Let's show you what we've been up to:
 
 ## Before it's too late: Your Ideas for a NeoNephos Mascot
 
