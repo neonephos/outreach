@@ -18,6 +18,7 @@
     - [Role Description](ambassador/ambassador_role.md)
     - [Funding Guide](ambassador/ambassador_funding_guide.md)
   - [Design](design/design.md)
+    - [Brand Guidelines](design/brand_guidelines.md)
   - [Merchandise](merchandise/merchandise.md)
 - [Link Index](link_index/link_index.md)
 - [Templates](templates/templates.md)
