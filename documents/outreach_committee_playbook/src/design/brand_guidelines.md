@@ -1,6 +1,6 @@
 # NeoNephos Foundation (NNF) – Brand Guidelines
 
-<img width="1020" height="568" alt="image" src="https://github.com/user-attachments/assets/7d165346-1fa5-47fd-95ac-caedd7bc3202" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7d165346-1fa5-47fd-95ac-caedd7bc3202" />
 
 > Source: `NNF_brand_guidebook.pdf`, final version of 3 December 2026 (14 pages). Text is transcribed from the guidebook. Descriptions of the visual examples are added from the page images and marked *[visual]*.
 > Logo files: [github.com/neonephos/artwork](https://github.com/neonephos/artwork), folder `other/neonephos-foundation/`.
