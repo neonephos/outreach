@@ -2,7 +2,7 @@
 
 NeoNephos offers branded merchandise for itself and its projects.
 
-> [!Hint]
+> [!Note]
 > NeoNephos projects might also autonomously procure project branded merchandise on their own initiative. This section only concerns itself with merchandise organized by the foundation.
 
 ## How to request merchandise?

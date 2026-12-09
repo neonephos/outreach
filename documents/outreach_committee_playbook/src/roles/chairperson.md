@@ -24,7 +24,7 @@ See [here](https://neonephos.org/election_policy).
 
 ## Expected Workload
 
-This table lista an estimate on the workload in hours of the Outreach Committee chairperson:
+This table lists an estimate on the weekly workload of the Outreach Committee chairperson:
 
 |Task|Expected Workload per week \[hours\] |
 |---|---|

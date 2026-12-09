@@ -6,10 +6,12 @@ This page is a reference with links for further reading. The links are thematica
 
 |Description|Note|
 |---|---|
-|[Events GitHub Board](https://github.com/orgs/neonephos/projects/8)| Primary management board for all events considered by NNF |
-|[Outreach Committee GitHub board](https://github.com/orgs/neonephos/projects/20)| Primary joint task board across the committee and all its SIGs|
-|[NNF Ambassador Application GitHub board](https://github.com/orgs/neonephos/projects/17)| Private visibility|
-|[NNF Social Media Posting GitHub board](https://github.com/orgs/neonephos/projects/19)|Social media posts are scheduled here. Private visibility|
+|[Events GitHub Board](https://github.com/orgs/neonephos/projects/8)| Primary management board for all events considered by NNF.|
+|[Outreach Committee GitHub board](https://github.com/orgs/neonephos/projects/20)| Primary joint task board across the committee and all its SIGs.|
+|[NNF Marketing & Social Media GitHub board](https://github.com/orgs/neonephos/projects/19)|Marketing & Social Media SIG Board. Bonus: Social media posts are scheduled here. Private visibility.|
+|[NNF Ambassador GitHub board](https://github.com/orgs/neonephos/projects/28)|Ambassador SIG board. Private visibility.|
+|[NNF Ambassador Application GitHub board](https://github.com/orgs/neonephos/projects/17)| Board of applicants. Private visibility.|
+|[NNF Design GitHub board](https://github.com/orgs/neonephos/projects/18)|Design and merchandise tasks.|
 
 ## General Links
 
@@ -20,7 +22,7 @@ This page is a reference with links for further reading. The links are thematica
 |[Overview of SIGs](https://github.com/neonephos/metadata)| Lists all NNF SIGs including those of the Outreach Committee. May have private visibility.|
 | [Election Policy](https://neonephos.org/election_policy)|Lists term limits of NNF Chairpersons.|
 
-## Social Media
+## Marketing & Social Media
 
 |Description|Note|
 |---|---|
