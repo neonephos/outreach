@@ -1,16 +1,16 @@
-## Role Description
+##  Community Ambassador April 2027 - March 2028
 
-Being a NeoNephos Ambassador requires steis linked to regular commitment to advance our outreach efforts. Therefore, exising Ambassadors apply to renew their term periodically. There is no limit for existing Ambassadors to reapply for the title. Each program is associated with a Creedly badge.
+### Scope
 
-### Community Ambassador April 2027 - March 2028
-
-Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. The Evaluation Committee will select participants based on the following criteria:
+Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. 
 
 #### Requirements
 
+The Evaluation Committee will select participants based on the following criteria:
+
 #### General
 
-- Willingness to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
+- Willed to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
 - 
 
 #### Experience
@@ -18,7 +18,9 @@ Ambassadors applying during the application phase in February 2027 are part of t
 ### Renewals
 
 
+#### 
 
+For existing ambassadors of the ```Community Ambassador December 2026 - March 2027```` and ```Community Ambassador 2026```` cohorts, the following requirements are waived:
 
 
 ### Community Ambassador Q3 2026 (duration: 1 year)
