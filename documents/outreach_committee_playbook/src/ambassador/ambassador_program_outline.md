@@ -10,7 +10,7 @@ The NeoNephos Ambassador program is overseen by the NeoNephos Outreach Committee
 
 ### Who can be an Ambassador?
 
-Every Ambassador must be at least 18 years old. If the Ambassador wants to receive NeoNephos merchandise, then being within the European Union or United Kingdom is required. The specific requirements differ over time, so check for published information during an active application period.
+Every ambassador must be at least 18 years old. If the ambassador wants to receive NeoNephos merchandise, then being within the European Union or United Kingdom is required. The specific requirements differ over time, so check for published information during an active application period.
 
 
 ## Application Phase
@@ -110,18 +110,39 @@ Furthermore:
 - The Ambassador SIG conducts an exit interview with the ambassador.
 - The Social Media SIG may liaise with the ambassador to create a good-bye blog post, reflecting on the ambassador's achievement and announcing the departure.
 
+### Removal by Inactivity
+
+An ambassador automatically exits the ambassador program due to inactivity if:
+
+- Personally absent, as determined by the [heartbeat criterium](#Heartbeat).
+
+Removals by inactivity can be halted or reversed by majority decision of the Ambassador SIG.
+
+### Removal through Code of Conduct Violation
+
+An ambassador automatically exits the ambassador program due to code of conduct violation if the Ambassador SIG or LF staff determine any of the following:
+
+- The ambassador severely violated the [Linux Foundation Europe Code of Conduct](https://linuxfoundation.eu/policies/code-of-conduct), with special attention laid to code sections:
+  - 1:*Treat each other with respect, professionalism, fairness, and sensitivity to our many differences and strengths, including in situations of high pressure and urgency.*
+  - 2:*Never harass or bully anyone verbally, physically or sexually.*
+  - 3:*Never discriminate on the basis of personal characteristics or group membership.*
+  - 4:*Communicate constructively and avoid demeaning or insulting behavior or language.*
+  - 7:*Respect the privacy of others and the confidentiality of data you access.*
+- The ambassador severely violated, if existing:
+  - The NeoNephos Code of conduct
+  - The NeoNephos Ambassador Code of Conduct
+
+### Removal through failure of 90-day plan
+
+An ambassador automatically exits the ambassador program if the Ambassador SIG concludes the targets of the 90 day plan have not been met. Removals by failure of reaching the targets of the 90-day plan can be halted or reversed by majority decision of the Ambassador SIG.
+
 ### Removal by Committee
 
-The Ambassador SIG can elect to remove an ambassador by a simple majority.
-
-In the rare circumstances, such as a severe code of conduct violation in the eyes of the SIG or LF, an ambassador may be removed immediately without vote.
-
-> [!NOTE]
-> Involuntarily removal is a rare occurrence which has not happened yet in the brief history of the NNF Ambassador Program.
+The Ambassador SIG can elect to remove an ambassador by a simple majority with no reasoning required.
 
 #### Clean up activities
 
-- The Ambassador works together with the Ambassador SIG to cleanly exit the program.
+- The ambassador works together with the Ambassador SIG to cleanly exit the program.
 
 This entails:
 
