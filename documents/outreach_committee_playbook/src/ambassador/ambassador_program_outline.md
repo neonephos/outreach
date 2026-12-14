@@ -98,6 +98,9 @@ Every quarter an ambassador is invited by the Ambassador SIG for a brief retrope
 
 ## Exit Phase
 
+>[!Note]
+> Automatic exists are exists of the ambassador program where no vote is required, meaning reaching the criteria for automatic exists is sufficient for removal.
+
 ### Exit by Ambassador
 
 An ambassador can voluntarily leave the NNF Ambassador Program by:
