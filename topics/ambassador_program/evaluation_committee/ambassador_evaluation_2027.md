@@ -14,7 +14,7 @@ The NNF SIGs always welcome help. This section lists the attributes an ideal amb
 
 The [Marketing & Social Media SIG](https://github.com/neonephos/outreach/tree/main/topics/social_media) would like to welcome **3** ambassadors with at least one of the following attributes:
 
-|Activity|Example of work items |Desirable activity level per week (in hours)|Weight|
+|Activity|Example of work items |Desirable activity level per week (in hours)|Importance Weight (0-5)|
 |---|---|---|---|
 |Contribute to [blog posts](https://neonephos.org/blog) with a technical or community focus|write blog posts|2|3|
 |Contribute to NNF podcast | moderate, interviewee, post production|3 |2|
