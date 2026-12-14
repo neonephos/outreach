@@ -2,7 +2,7 @@
 
 ### Scope
 
-Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. 
+Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. The cohort starts on ```2027-04-01``` and ends on ````2028-03-31``` (inclusive).
 
 #### Requirements
 
