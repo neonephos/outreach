@@ -1,6 +1,6 @@
 ## Role Description
 
-Being a NeoNephos Ambassador requires steis linked to regular commitment to advance our outreach efforts. Therefore, exising Ambassadors apply to renew their term periodically. There is no limit for existing Ambassadors to reapply for the title. Each program is associated with a Creedly badge.
+Being a NeoNephos Ambassador is linked to regular commitment to advance our outreach efforts. Therefore, exising Ambassadors apply to renew their term periodically. There is no limit for existing Ambassadors to reapply for the title. Each program is associated with a Creedly badge.
 
 ### Community Ambassador Q3 2026 (duration: 1 year)
 
