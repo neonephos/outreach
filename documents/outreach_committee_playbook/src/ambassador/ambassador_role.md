@@ -1,5 +1,7 @@
 ##  Community Ambassador April 2027 - March 2028
 
+The NeoNephos Ambassadors are furthering our mission of "making cloud native sovereign". They are a personification of NNF, carrying our vision and values to the world.
+
 ### Scope
 
 Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. The cohort starts on ```2027-04-01``` and ends on ````2028-03-31``` (inclusive).
@@ -10,8 +12,16 @@ The Evaluation Committee will select participants based on the following criteri
 
 #### General
 
-- Willed to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
-- 
+A NeoNephos Ambassador must:
+
+- Agree to carry the [vision of the NeoNephos Foundation](https://neonephos.org/goals) forward
+- Promote our values
+- Willingness to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
+- Willingness to be promoted on LinkedIn as required for the ambassador duties
+
+#### SIG Specific
+
+Every SIG submits information to the Ambassador SIG with regards to their 
 
 #### Experience
 
