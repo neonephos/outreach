@@ -15,13 +15,14 @@ The Evaluation Committee will select participants based on the following criteri
 A NeoNephos Ambassador must:
 
 - Agree to carry the [vision of the NeoNephos Foundation](https://neonephos.org/goals) forward
-- Promote our values
+- Promote our values and adhering to the [Linux Foundation Europe Code of Conduct](https://linuxfoundation.eu/policies/code-of-conduct)
 - Willingness to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
 - Willingness to be promoted on LinkedIn as required for the ambassador duties
 
 #### SIG Specific
 
-Every SIG submits information to the Ambassador SIG with regards to their 
+NeoNephos Ambassadors often contribute to NeoNephos Special Interest Groups (SIGs). 
+Every SIG submits information to the Ambassador SIG with regards to their needs and requirements. This influences the decisi
 
 #### Experience
 
