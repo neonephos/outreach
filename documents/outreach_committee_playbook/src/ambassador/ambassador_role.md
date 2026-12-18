@@ -73,7 +73,7 @@ NeoNephos Ambassadors:
 
 ## Transition of existing NeoNephos Ambassadors to this cohort
 
-For existing ambassadors of the ```Community Ambassador December 2026 - March 2027```` and ```Community Ambassador 2026``` cohorts, the following requirements are waived:
+For existing ambassadors of the ```Community Ambassador December 2026 - March 2027``` and ```Community Ambassador 2026``` cohorts, the following requirements are waived:
 
 - Establishment of 90 day plan
 
