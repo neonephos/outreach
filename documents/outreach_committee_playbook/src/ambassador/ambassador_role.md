@@ -1,90 +1,51 @@
-##  Community Ambassador April 2027 - March 2028
+#  Community Ambassador April 2027 - March 2028
 
 The NeoNephos Ambassadors are furthering our mission of "making cloud native sovereign". They are a personification of NNF, carrying our vision and values to the world.
 
-### Scope
+## Scope
 
-Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. The cohort starts on ```2027-04-01``` and ends on ````2028-03-31``` (inclusive).
-
-#### Requirements
-
-The Evaluation Committee will select participants based on the following criteria:
-
-#### General
-
-A NeoNephos Ambassador must:
-
-- Agree to carry the [vision of the NeoNephos Foundation](https://neonephos.org/goals) forward
-- Promote our values and adhering to the [Linux Foundation Europe Code of Conduct](https://linuxfoundation.eu/policies/code-of-conduct)
-- Willingness to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
-- Willingness to be promoted on LinkedIn as required for the ambassador duties
-
-#### SIG Specific
-
-NeoNephos Ambassadors often contribute to NeoNephos Special Interest Groups (SIGs). 
-Every SIG submits information to the Ambassador SIG with regards to their needs and requirements. This influences the decisi
-
-#### Experience
-
-### Renewals
-
-
-#### 
-
-For existing ambassadors of the ```Community Ambassador December 2026 - March 2027```` and ```Community Ambassador 2026```` cohorts, the following requirements are waived:
-
-
-### Community Ambassador Q3 2026 (duration: 1 year)
-
-Starting in Q3 2026, the rules for becoming an Ambassador are strengthened, as now enough time has passed to establish the program. Applicants are evaluated against these criteria and voted on by the NeoNephos Ambassador working group within the Outreach Committee.
-
-> [!Warning]
-> The ```Community Ambassador Q3 2026``` role is retired and listed for archival purposes only.
-
-#### Requirements
-
-At least one the activities related to the following requirements must have occurred within the last 365 days:
-
--   Hosted at least one NeoNephos Community Call.
-
--   Held at least 1 NeoNephos focused talk at an event of significance in the eyes of the Outreach Committee.
-    
--   Made contributions of significant size to our projects in the eyes of the TAC.
-    
--   Created NeoNephos focused content such as videos or blogs to an audience of significant size in the eyes of the Outreach Committee.
-    
--   Has otherwise contributed in a manner seen as sufficient by the Outreach Committee.
-
-Fulfillment of these criteria does not guarantee ambassadorship.
-    
-## Benefits
-
-### Credly Badge
-
-The Ambassador receives a NeoNephos Ambassador [Credly badge](https://www.credly.com/org/the-linux-foundation/badge/neonephos-ambassador.1).
-
-### Discounts on some events
-
-If the NeoNephos Foundation receives discount codes for participation at events, Ambassadors may also be able to utilize these codes.
-
-### Merchandise to stock up on
-
-Ambassadors [may apply for some branded NNF merchandise](https://github.com/neonephos/outreach/issues) like T-Shirts, caps and similar.
-
-## Requirements
-
-To maintain an Ambassador status, the following activities may be conducted by the Ambassador:
-
--   write blog entries
-    
--   organize events
-    
--   organize workshops
-    
--   run a NeoNephos booth at an event  
-
-The Outreach Committee liaises with the Ambassador on the exact requirements, tailored to one's individual circumstances.
+Ambassadors applying during the application phase in February 2027 are part of the ```Community Ambassador April 2027 - March 2028``` cohort. The active phase of ambassadorship of this cohort starts on ```2027-04-01``` and ends on ````2028-03-31``` (inclusive).
 
 ## Application
 
-To become an Ambassador, apply through our [Ambassador application form](https://share.hsforms.com/1adSxGqXUQu6NzhIoik9N5w4tvhy) during the [application period](https://neonephos.org/ambassador).
+To become an Ambassador, apply through our [Ambassador application form](https://share.hsforms.com/1adSxGqXUQu6NzhIoik9N5w4tvhy) during the [application period February 1 – February 28, 2027](https://neonephos.org/ambassador).
+
+## Requirements
+
+The Evaluation Committee will select participants based on the following criteria:
+
+### General
+
+A NeoNephos Ambassador must:
+
+- Agree to carry the [vision of the NeoNephos Foundation](https://neonephos.org/goals) forward.
+- Promote our values and adhering to the [Linux Foundation Europe Code of Conduct](https://linuxfoundation.eu/policies/code-of-conduct).
+- Willingness to be listed on [the official ambassadors page](https://neonephos.org/ambassador) by full name and photo.
+- Willingness to be promoted on LinkedIn or related NeoNephos social media channels as required for the ambassador duties.
+
+### SIG Specific
+
+NeoNephos Ambassadors often contribute to NeoNephos Special Interest Groups (SIGs). Every SIG submits information about their current needs and requirements to the Ambassador SIG. This influences the decision making of the [Evaluation Committee](./ambassador/ambassador_evaluation_committee_procedures.md) when evaluating applicants.
+
+### Experience
+
+The Evaluation Committee weighs the experience of candidates in the decision making. The level of experience is dependent based on the thematic area a candidate would like to contribute to, therefore there is no hard limit.
+
+## Benefits
+
+NeoNephos Ambassadors:
+
+- Receive a NeoNephos Ambassador [Credly badge](https://www.credly.com/org/the-linux-foundation/badge/neonephos-ambassador.1).
+- [Are eligible for NNF merchandise](https://github.com/neonephos/outreach/issues) like T-shirts, caps and specific ambassador merchandise.
+- [Are eligible for a quarterly €400 mini-stipend](https://outreachplaybook.neonephos.org/ambassador/ambassador_funding_guide.html).
+- May get discount codes for participation at events.
+- *May* be invited to workshops of the NNF committees.
+
+## Renewals
+
+For existing ambassadors of the ```Community Ambassador December 2026 - March 2027```` and ```Community Ambassador 2026```` cohorts, the following requirements are waived:
+
+- Establishment of 90 day plan
+
+> [!Note]
+> The requirement to submit the application form is not waived. Existing ambassadors must resubmit the application form.
