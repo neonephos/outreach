@@ -50,7 +50,7 @@ A NeoNephos Ambassador must:
 It is desirable that NeoNephos Ambassadors contribute to NeoNephos Special Interest Groups (SIGs). Every SIG submits information about their current needs and requirements to the Ambassador SIG. This influences the decision making of the [Evaluation Committee](./ambassador/ambassador_evaluation_committee_procedures.md) when evaluating applicants.
 
 > [!Tip]
-> View the current SIG requirements see [here](./ambassador/ambassador_sig_requirements).
+> View the current SIG requirements see [here](https://github.com/neonephos/outreach/tree/main/topics/ambassador_program/evaluation_committee/ambassador-sig-requirements).
 
 ### Experience
 
