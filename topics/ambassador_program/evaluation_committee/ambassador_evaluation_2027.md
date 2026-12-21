@@ -25,6 +25,14 @@ The [Marketing & Social Media SIG](https://github.com/neonephos/outreach/tree/ma
 |NNF Website Content Manager| add events to website, keep pages current|2|4|
 |NNF Website Development|keep page up-to-date, merge technical pull requests, develop website further| 5 (average)|4|
 
+### Ambassador SIG
+
+The [Ambassador SIG](https://github.com/neonephos/sig-ambassador) would like to welcome **1** ambassador with the following attribute:
+
+|Activity|Example of work items |Desirable activity level per week (in hours)|Importance Weight (0-5)|
+|---|---|---|---|
+|Ambassador Buddy|Be a buddy for new ambassadors. Candidate should ideally be an existing ambassador that is renewing ambassadorship or a new ambassador with experience being an ambassador.|2|3|
+
 
 ### Events SIG
 
