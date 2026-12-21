@@ -33,6 +33,10 @@ Welcome back! What better way to cap off the end of the year than revisiting wha
 
 We have tracked over [27 events](https://github.com/orgs/neonephos/projects/8/views/1?pane=issue&itemId=336379932&issue=neonephos%7Cevents%7C61&filterQuery=label%3AEvent+AND+status%3AAttended) with at least some form of NeoNephos participation in 2026. And that is not even everything, as there are domain-specific events with participation from representatives of our projects that we did not include in the count. From small to large, local to worldwide, representatives from the foundation and our projects are deeply ingrained in the fabric of the cloud native community.
 
+Particularly noteworthy events were our sponsorings of [KubeCon+CloudNativeCon Europe](https://neonephos.org/blog/20260402_kubecon_recap), [KCD Sofia](https://github.com/neonephos/events/issues/30) and the [Open Source Summit Europe](https://neonephos.org/blog/20261022_open_source_summit).
+
+<img width="100%" alt="661222701-b1d169da-2d44-48a0-aa3c-153b54208877" src="https://github.com/user-attachments/assets/c9b07379-3b1e-436c-a605-9b5c14971cca" />
+
 For the first time, attendance of many of these events has been centrally managed by our [Events SIG](https://github.com/neonephos/sig-events) which was also established in 2026. Through this SIG we allow the broader community to participate in the selection, planning and evaluation of events of interest to the NeoNephos Foundation.
 
 Building on this solid foundation, in 2027 we hope to involve the community even more in this group and also sharpen our skills in reviewing the outcome of events which we have attended.
@@ -47,6 +51,8 @@ The next ambassador application phase is just around the corner in February 2027
 
 Since the start of the foundation in 2025, a firm goal was to establish a recognizable branding, starting by rehauling out visual identity. In 2026 we laid the first important steps toward that goal by introducing [a new logomark](https://neonephos.org/blog/20260708_new_logo_mark).
 This now ubiquitous design which is found everywhere, from our website to all of our slides, preceded careful analysis and study. The outcome is a shape which communicates important cornerstones of our attributes - such as openness, stability and interoperability, in an easily recognizable visual form.
+
+<img width="100%" alt="download" src="https://github.com/user-attachments/assets/bdad6160-c104-42fc-9213-9b3d87c7c327" />
 
 We encourage you to [re-read](https://neonephos.org/blog/20260708_new_logo_mark) the design process behind this and also look at our [brand guidelines](https://outreachplaybook.neonephos.org/design/brand_guidelines.html) in case you'd like to use the logo yourself!
 
@@ -86,4 +92,4 @@ A big shout out to all the contributors of our [mascot questionnaire!](https://d
 Thanks to you we created a curated selection of fan favorites which the NeoNephos Outreach Committee could vote on. The next step is to present the winner to the Governing Board for final approval.
 As always: The entire mascot selection process is described [here](https://github.com/neonephos/outreach/issues/80).
 
-That's it for November! Don't forget to follow us on [LinkedIn](https://www.linkedin.com/company/neonephos-foundation), converse with us on [Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion/topic/channel.20events/with/558483910) or meet us in person at one of the many [events](https://neonephos.org/events) we attend!
+**That's it for December!** Don't forget to follow us on [LinkedIn](https://www.linkedin.com/company/neonephos-foundation), converse with us on [Zulip](https://linuxfoundation.zulipchat.com/#narrow/channel/525732-neonephos-discussion/topic/channel.20events/with/558483910) or meet us in person at one of the many [events](https://neonephos.org/events) we attend! We wish you happy holidays and are excited to welcome you back in 2027!
