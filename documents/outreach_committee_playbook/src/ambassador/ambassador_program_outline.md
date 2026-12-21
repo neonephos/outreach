@@ -132,7 +132,7 @@ An ambassador automatically exits the ambassador program due to code of conduct 
   - 4:*Communicate constructively and avoid demeaning or insulting behavior or language.*
   - 7:*Respect the privacy of others and the confidentiality of data you access.*
 - The ambassador severely violated, if existing:
-  - The NeoNephos Code of conduct
+  - The NeoNephos Code of Conduct
   - The NeoNephos Ambassador Code of Conduct
 
 ### Removal through failure of 90-day plan
