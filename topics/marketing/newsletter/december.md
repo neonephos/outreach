@@ -37,6 +37,8 @@ Particularly noteworthy events were our sponsorings of [KubeCon+CloudNativeCon E
 
 <img width="100%" alt="661222701-b1d169da-2d44-48a0-aa3c-153b54208877" src="https://github.com/user-attachments/assets/c9b07379-3b1e-436c-a605-9b5c14971cca" />
 
+*NeoNephos Foundation at KCD Sofia.*
+
 For the first time, attendance of many of these events has been centrally managed by our [Events SIG](https://github.com/neonephos/sig-events) which was also established in 2026. Through this SIG we allow the broader community to participate in the selection, planning and evaluation of events of interest to the NeoNephos Foundation.
 
 Building on this solid foundation, in 2027 we hope to involve the community even more in this group and also sharpen our skills in reviewing the outcome of events which we have attended.
