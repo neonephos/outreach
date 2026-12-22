@@ -36,7 +36,14 @@ The [Ambassador SIG](https://github.com/neonephos/sig-ambassador) would like to 
 
 ### Events SIG
 
-The [Events SIG](https://github.com/neonephos/outreach/tree/main/topics/events) would like to welcome **todo** ambassadors with at least one of the following attributes each:
+The [Events SIG](https://github.com/neonephos/outreach/tree/main/topics/events) would like to welcome **2** ambassadors with at least one of the following attributes each:
+
+|Activity|Example of work items |Desirable activity level per week (in hours)|Importance Weight (0-5)|
+|---|---|---|---|
+|Host on-site NNF Events|Host smaller (<100 people) NNF related events and knowledge sessions|4|3|
+|Host virtual NNF Events|Host virtual NNF Events|3|4|
+|Booth Staff | Generally interested / on-call to do booth service for NNF booth at events | 3 (average) |4|
+|Speaker| Generally interested in speakership (NNF topics) at events |3|4|
 
 ### KPI SIG
 
