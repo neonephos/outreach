@@ -44,6 +44,9 @@ Particularly noteworthy events were our sponsorings of [KubeCon+CloudNativeCon E
 <img width="49%" height="533" alt="osseu2" src="https://github.com/user-attachments/assets/9bfb0c6f-a64a-400b-899f-2509ee2fa91f" />
 *NeoNephos Foundation at OSSEU*
 
+<img width="50%" alt="gardenerhackathon" src="https://github.com/user-attachments/assets/84cc63d3-d988-4d99-af46-dbc62facfe7c" />
+*Gardener Hackathon.*
+
 For the first time, attendance of many of these events has been centrally managed by our [Events SIG](https://github.com/neonephos/sig-events) which was also established in 2026. Through this SIG we allow the broader community to participate in the selection, planning and evaluation of events of interest to the NeoNephos Foundation.
 
 Building on this solid foundation, in 2027 we hope to involve the community even more in this group and also sharpen our skills in reviewing the outcome of events which we have attended.
