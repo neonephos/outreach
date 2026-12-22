@@ -35,6 +35,11 @@ We have tracked over [27 events](https://github.com/orgs/neonephos/projects/8/vi
 
 Particularly noteworthy events were our sponsorings of [KubeCon+CloudNativeCon Europe](https://neonephos.org/blog/20260402_kubecon_recap), [KCD Sofia](https://github.com/neonephos/events/issues/30) and the [Open Source Summit Europe](https://neonephos.org/blog/20261022_open_source_summit).
 
+<img width="49%" alt="KubeCon + CloudNativeCon amsterdam" src="https://github.com/user-attachments/assets/d8ff58f7-12f7-4e1f-abc2-9bd63c16b902" />
+<img width="49%" alt="KubeCon + CloudNativeCon amsterdam" src="https://github.com/user-attachments/assets/8d19b576-0890-47f3-8e3d-caffb7d2f2a5" />
+
+*NeoNephos Foundation at KubeCon + CloudNativeCon.*
+
 <img width="49%" alt="kcd sofia" src="https://github.com/user-attachments/assets/c9b07379-3b1e-436c-a605-9b5c14971cca" />
 <img width="49%" alt="kcdsofia" src="https://github.com/user-attachments/assets/6295b7b1-ae24-4dee-8156-9fe8436c1c12" />
 
