@@ -17,6 +17,7 @@
   - [Ambassador Program](ambassador/ambassador_program_outline.md)
     - [Role Description](ambassador/ambassador_role.md)
     - [Funding Guide](ambassador/ambassador_funding_guide.md)
+    - [Evaluation Committee Procedures](ambassador/ambassador_evaluation_committee_procedures.md)
   - [Design](design/design.md)
     - [Brand Guidelines](design/brand_guidelines.md)
   - [Merchandise](merchandise/merchandise.md)
