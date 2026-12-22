@@ -35,9 +35,14 @@ We have tracked over [27 events](https://github.com/orgs/neonephos/projects/8/vi
 
 Particularly noteworthy events were our sponsorings of [KubeCon+CloudNativeCon Europe](https://neonephos.org/blog/20260402_kubecon_recap), [KCD Sofia](https://github.com/neonephos/events/issues/30) and the [Open Source Summit Europe](https://neonephos.org/blog/20261022_open_source_summit).
 
-<img width="100%" alt="661222701-b1d169da-2d44-48a0-aa3c-153b54208877" src="https://github.com/user-attachments/assets/c9b07379-3b1e-436c-a605-9b5c14971cca" />
+<img width="49%" alt="kcd sofia" src="https://github.com/user-attachments/assets/c9b07379-3b1e-436c-a605-9b5c14971cca" />
+<img width="49%" alt="kcdsofia" src="https://github.com/user-attachments/assets/6295b7b1-ae24-4dee-8156-9fe8436c1c12" />
 
 *NeoNephos Foundation at KCD Sofia.*
+
+<img width="49%" alt="osseu" src="https://github.com/user-attachments/assets/7b3349ee-5bd1-4757-8b31-ad77f5ba7239" />
+<img width="49%" height="533" alt="osseu2" src="https://github.com/user-attachments/assets/9bfb0c6f-a64a-400b-899f-2509ee2fa91f" />
+*NeoNephos Foundation at OSSEU*
 
 For the first time, attendance of many of these events has been centrally managed by our [Events SIG](https://github.com/neonephos/sig-events) which was also established in 2026. Through this SIG we allow the broader community to participate in the selection, planning and evaluation of events of interest to the NeoNephos Foundation.
 
