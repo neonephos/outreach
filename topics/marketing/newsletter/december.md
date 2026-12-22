@@ -59,7 +59,7 @@ The next ambassador application phase is just around the corner in February 2027
 Since the start of the foundation in 2025, a firm goal was to establish a recognizable branding, starting by rehauling out visual identity. In 2026 we laid the first important steps toward that goal by introducing [a new logomark](https://neonephos.org/blog/20260708_new_logo_mark).
 This now ubiquitous design which is found everywhere, from our website to all of our slides, preceded careful analysis and study. The outcome is a shape which communicates important cornerstones of our attributes - such as openness, stability and interoperability, in an easily recognizable visual form.
 
-<img width="100%" alt="download" src="https://github.com/user-attachments/assets/bdad6160-c104-42fc-9213-9b3d87c7c327" />
+<img width="50%" alt="logomark" src="https://github.com/user-attachments/assets/65c67763-15a7-4a2d-9ba0-f60930883d63" />
 
 We encourage you to [re-read](https://neonephos.org/blog/20260708_new_logo_mark) the design process behind this and also look at our [brand guidelines](https://outreachplaybook.neonephos.org/design/brand_guidelines.html) in case you'd like to use the logo yourself!
 
